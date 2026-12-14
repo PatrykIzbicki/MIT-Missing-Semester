@@ -1,0 +1,5 @@
+/tmp:
+snap-private-tmp
+systemd-private-7331809fb71144a2a9062eabd69fdb25-chrony.service-R9wVUS
+systemd-private-7331809fb71144a2a9062eabd69fdb25-polkit.service-MyqWfp
+systemd-private-7331809fb71144a2a9062eabd69fdb25-systemd-logind.service-B5vFFL
